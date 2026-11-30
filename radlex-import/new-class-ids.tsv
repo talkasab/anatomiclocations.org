@@ -1,0 +1,964 @@
+Anatomic Locations ID	Provisional RID	Label
+RID294_RID5824	RID51000	left uterine adnexa
+RID294_RID5825	RID51001	right uterine adnexa
+RID935_RID5824	RID51002	left adrenal artery
+RID935_RID5825	RID51003	right adrenal artery
+RID1011_RID5824	RID51004	left brachiocephalic vein
+RID1011_RID5825	RID51005	right brachiocephalic vein
+RID29955_RID5824	RID51006	left accessory breast tissue
+RID29955_RID5825	RID51007	right accessory breast tissue
+RID944_RID5824	RID51008	left common iliac artery
+RID944_RID5825	RID51009	right common iliac artery
+RID1193_RID5824	RID51010	left common iliac vein
+RID1193_RID5825	RID51011	right common iliac vein
+RID1362_RID5824	RID51012	left pleura
+RID1362_RID5825	RID51013	right pleura
+RID2553_RID5824	RID51014	left pubis
+RID2553_RID5825	RID51015	right pubis
+RID375_RID5824	RID51016	left spermatic cord
+RID375_RID5825	RID51017	right spermatic cord
+RID371_RID5824	RID51018	left epididymis
+RID371_RID5825	RID51019	right epididymis
+RID2638_RID5824	RID51020	left lower extremity
+RID2638_RID5825	RID51021	right lower extremity
+RID2639_RID5824	RID51022	left hip
+RID2639_RID5825	RID51023	right hip
+RID2660_RID5824	RID51024	left thigh
+RID2660_RID5825	RID51025	right thigh
+RID2869_RID5824	RID51026	left leg
+RID2869_RID5825	RID51027	right leg
+RID28545_RID5824	RID51028	left ankle
+RID28545_RID5825	RID51029	right ankle
+RID28829_RID5824	RID51030	left foot
+RID28829_RID5825	RID51031	right foot
+RID2640_RID5824	RID51036	left hip joint
+RID2640_RID5825	RID51037	right hip joint
+RID2531_RID5824	RID51038	left ilium
+RID2531_RID5825	RID51039	right ilium
+RID2545_RID5824	RID51040	left ischium
+RID2545_RID5825	RID51041	right ischium
+RID2564_RID5824	RID51042	left acetabulum
+RID2564_RID5825	RID51043	right acetabulum
+RID2644_RID5824	RID51044	left acetabular labrum
+RID2644_RID5825	RID51045	right acetabular labrum
+RID2567_RID5824	RID51046	left acetabular notch
+RID2567_RID5825	RID51047	right acetabular notch
+RID2668_RID5824	RID51048	left femoral neck
+RID2668_RID5825	RID51049	right femoral neck
+RID2652_RID5824	RID51050	left pubofemoral ligament
+RID2652_RID5825	RID51051	right pubofemoral ligament
+RID2650_RID5824	RID51052	left iliofemoral ligament
+RID2650_RID5825	RID51053	right iliofemoral ligament
+RID2651_RID5824	RID51054	left ischiofemoral ligament
+RID2651_RID5825	RID51055	right ischiofemoral ligament
+RID2872_RID5824	RID51056	left head of fibula
+RID2872_RID5825	RID51057	right head of fibula
+RID2875_RID5824	RID51058	left neck of fibula
+RID2875_RID5825	RID51059	right neck of fibula
+RID3004_RID5824	RID51060	left ankle joint
+RID3004_RID5825	RID51061	right ankle joint
+RID2959_RID5824	RID51062	left calcaneus
+RID2959_RID5825	RID51063	right calcaneus
+RID2962_RID5824	RID51064	left calcaneal tuberosity
+RID2962_RID5825	RID51065	right calcaneal tuberosity
+RID2949_RID5824	RID51066	left talus
+RID2949_RID5825	RID51067	right talus
+RID2957_RID5824	RID51068	left talar sulcus
+RID2957_RID5825	RID51069	right talar sulcus
+RID2952_RID5824	RID51070	left medial tubercle of talus
+RID2952_RID5825	RID51071	right medial tubercle of talus
+RID2976_RID5824	RID51072	left tarsal navicular
+RID2976_RID5825	RID51073	right tarsal navicular
+RID2973_RID5824	RID51074	left cuboid
+RID2973_RID5825	RID51075	right cuboid
+RID2978_RID5824	RID51076	left medial cuneiform
+RID2978_RID5825	RID51077	right medial cuneiform
+RID2983_RID5824	RID51078	left lateral cuneiform
+RID2983_RID5825	RID51079	right lateral cuneiform
+RID2981_RID5824	RID51080	left intermediate cuneiform
+RID2981_RID5825	RID51081	right intermediate cuneiform
+RID3184_RID5824	RID51082	left Achilles tendon
+RID3184_RID5825	RID51083	right Achilles tendon
+RID3055_RID5824	RID51084	left calcaneocuboid joint
+RID3055_RID5825	RID51085	right calcaneocuboid joint
+RID38808_RID5824	RID51086	left anterior tibiofibular ligament
+RID38808_RID5825	RID51087	right anterior tibiofibular ligament
+RID38809_RID5824	RID51088	left posterior tibiofibular ligament
+RID38809_RID5825	RID51089	right posterior tibiofibular ligament
+RID3022_RID5824	RID51090	left anterior talofibular ligament
+RID3022_RID5825	RID51091	right anterior talofibular ligament
+RID3024_RID5824	RID51092	left posterior talofibular ligament
+RID3024_RID5825	RID51093	right posterior talofibular ligament
+RID3015_RID5824	RID51094	left anterior tibiotalar ligament
+RID3015_RID5825	RID51095	right anterior tibiotalar ligament
+RID3016_RID5824	RID51096	left deep posterior tibiotalar ligament
+RID3016_RID5825	RID51097	right deep posterior tibiotalar ligament
+RID3020_RID5824	RID51098	left tibionavicular ligament
+RID3020_RID5825	RID51099	right tibionavicular ligament
+RID3018_RID5824	RID51100	left tibiocalcaneal ligament
+RID3018_RID5825	RID51101	right tibiocalcaneal ligament
+RID3023_RID5824	RID51102	left calcaneofibular ligament
+RID3023_RID5825	RID51103	right calcaneofibular ligament
+RID3129_RID2993	RID51104	metatarsophalangeal joint of great toe
+RID3129_RID2993_RID5824	RID51105	left metatarsophalangeal joint of great toe
+RID3129_RID2993_RID5825	RID51106	right metatarsophalangeal joint of great toe
+RID3129_RID2996	RID51107	metatarsophalangeal joint of second toe
+RID3129_RID2996_RID5824	RID51108	left metatarsophalangeal joint of second toe
+RID3129_RID2996_RID5825	RID51109	right metatarsophalangeal joint of second toe
+RID3129_RID2997	RID51110	metatarsophalangeal joint of third toe
+RID3129_RID2997_RID5824	RID51111	left metatarsophalangeal joint of third toe
+RID3129_RID2997_RID5825	RID51112	right metatarsophalangeal joint of third toe
+RID3129_RID2998	RID51113	metatarsophalangeal joint of fourth toe
+RID3129_RID2998_RID5824	RID51114	left metatarsophalangeal joint of fourth toe
+RID3129_RID2998_RID5825	RID51115	right metatarsophalangeal joint of fourth toe
+RID3129_RID2999	RID51116	metatarsophalangeal joint of fifth toe
+RID3129_RID2999_RID5824	RID51117	left metatarsophalangeal joint of fifth toe
+RID3129_RID2999_RID5825	RID51118	right metatarsophalangeal joint of fifth toe
+RID34530_RID2993	RID51119	interphalangeal joint of great toe
+RID34530_RID2993_RID5824	RID51120	left interphalangeal joint of great toe
+RID34530_RID2993_RID5825	RID51121	right interphalangeal joint of great toe
+RID3139_RID2996	RID51122	proximal interphalangeal joint of second toe
+RID3139_RID2996_RID5824	RID51123	left proximal interphalangeal joint of second toe
+RID3139_RID2996_RID5825	RID51124	right proximal interphalangeal joint of second toe
+RID3139_RID2997	RID51125	proximal interphalangeal joint of third toe
+RID3139_RID2997_RID5824	RID51126	left proximal interphalangeal joint of third toe
+RID3139_RID2997_RID5825	RID51127	right proximal interphalangeal joint of third toe
+RID3139_RID2998	RID51128	proximal interphalangeal joint of fourth toe
+RID3139_RID2998_RID5824	RID51129	left proximal interphalangeal joint of fourth toe
+RID3139_RID2998_RID5825	RID51130	right proximal interphalangeal joint of fourth toe
+RID3139_RID2999	RID51131	proximal interphalangeal joint of fifth toe
+RID3139_RID2999_RID5824	RID51132	left proximal interphalangeal joint of fifth toe
+RID3139_RID2999_RID5825	RID51133	right proximal interphalangeal joint of fifth toe
+RID3148_RID2996	RID51134	distal interphalangeal joint of second toe
+RID3148_RID2996_RID5824	RID51135	left distal interphalangeal joint of second toe
+RID3148_RID2996_RID5825	RID51136	right distal interphalangeal joint of second toe
+RID3148_RID2997	RID51137	distal interphalangeal joint of third toe
+RID3148_RID2997_RID5824	RID51138	left distal interphalangeal joint of third toe
+RID3148_RID2997_RID5825	RID51139	right distal interphalangeal joint of third toe
+RID3148_RID2998	RID51140	distal interphalangeal joint of fourth toe
+RID3148_RID2998_RID5824	RID51141	left distal interphalangeal joint of fourth toe
+RID3148_RID2998_RID5825	RID51142	right distal interphalangeal joint of fourth toe
+RID3148_RID2999	RID51143	distal interphalangeal joint of fifth toe
+RID3148_RID2999_RID5824	RID51144	left distal interphalangeal joint of fifth toe
+RID3148_RID2999_RID5825	RID51145	right distal interphalangeal joint of fifth toe
+RID2986_RID2993	RID51146	first metatarsal
+RID2986_RID2993_RID5824	RID51147	left first metatarsal
+RID2986_RID2993_RID5825	RID51148	right first metatarsal
+RID2986_RID2996	RID51149	second metatarsal
+RID2986_RID2996_RID5824	RID51150	left second metatarsal
+RID2986_RID2996_RID5825	RID51151	right second metatarsal
+RID2986_RID2997	RID51152	third metatarsal
+RID2986_RID2997_RID5824	RID51153	left third metatarsal
+RID2986_RID2997_RID5825	RID51154	right third metatarsal
+RID2986_RID2998	RID51155	fourth metatarsal
+RID2986_RID2998_RID5824	RID51156	left fourth metatarsal
+RID2986_RID2998_RID5825	RID51157	right fourth metatarsal
+RID13324_RID5824	RID51158	left fifth metatarsal
+RID13324_RID5825	RID51159	right fifth metatarsal
+RID3000_RID2993	RID51160	proximal phalanx of great toe
+RID3000_RID2993_RID5824	RID51161	left proximal phalanx of great toe
+RID3000_RID2993_RID5825	RID51162	right proximal phalanx of great toe
+RID3000_RID2996	RID51163	proximal phalanx of second toe
+RID3000_RID2996_RID5824	RID51164	left proximal phalanx of second toe
+RID3000_RID2996_RID5825	RID51165	right proximal phalanx of second toe
+RID3000_RID2997	RID51166	proximal phalanx of third toe
+RID3000_RID2997_RID5824	RID51167	left proximal phalanx of third toe
+RID3000_RID2997_RID5825	RID51168	right proximal phalanx of third toe
+RID3000_RID2998	RID51169	proximal phalanx of fourth toe
+RID3000_RID2998_RID5824	RID51170	left proximal phalanx of fourth toe
+RID3000_RID2998_RID5825	RID51171	right proximal phalanx of fourth toe
+RID3000_RID2999	RID51172	proximal phalanx of fifth toe
+RID3000_RID2999_RID5824	RID51173	left proximal phalanx of fifth toe
+RID3000_RID2999_RID5825	RID51174	right proximal phalanx of fifth toe
+RID3001_RID2996	RID51175	middle phalanx of second toe
+RID3001_RID2996_RID5824	RID51176	left middle phalanx of second toe
+RID3001_RID2996_RID5825	RID51177	right middle phalanx of second toe
+RID3001_RID2997	RID51178	middle phalanx of third toe
+RID3001_RID2997_RID5824	RID51179	left middle phalanx of third toe
+RID3001_RID2997_RID5825	RID51180	right middle phalanx of third toe
+RID3001_RID2998	RID51181	middle phalanx of fourth toe
+RID3001_RID2998_RID5824	RID51182	left middle phalanx of fourth toe
+RID3001_RID2998_RID5825	RID51183	right middle phalanx of fourth toe
+RID3001_RID2999	RID51184	middle phalanx of fifth toe
+RID3001_RID2999_RID5824	RID51185	left middle phalanx of fifth toe
+RID3001_RID2999_RID5825	RID51186	right middle phalanx of fifth toe
+RID3002_RID2993	RID51187	distal phalanx of great toe
+RID3002_RID2993_RID5824	RID51188	left distal phalanx of great toe
+RID3002_RID2993_RID5825	RID51189	right distal phalanx of great toe
+RID3002_RID2996	RID51190	distal phalanx of second toe
+RID3002_RID2996_RID5824	RID51191	left distal phalanx of second toe
+RID3002_RID2996_RID5825	RID51192	right distal phalanx of second toe
+RID3002_RID2997	RID51193	distal phalanx of third toe
+RID3002_RID2997_RID5824	RID51194	left distal phalanx of third toe
+RID3002_RID2997_RID5825	RID51195	right distal phalanx of third toe
+RID3002_RID2998	RID51196	distal phalanx of fourth toe
+RID3002_RID2998_RID5824	RID51197	left distal phalanx of fourth toe
+RID3002_RID2998_RID5825	RID51198	right distal phalanx of fourth toe
+RID3002_RID2999	RID51199	distal phalanx of fifth toe
+RID3002_RID2999_RID5824	RID51200	left distal phalanx of fifth toe
+RID3002_RID2999_RID5825	RID51201	right distal phalanx of fifth toe
+RID949_RID5824	RID51202	left superior gluteal artery
+RID949_RID5825	RID51203	right superior gluteal artery
+RID950_RID5824	RID51204	left inferior gluteal artery
+RID950_RID5825	RID51205	right inferior gluteal artery
+RID957_RID5824	RID51206	left external iliac artery
+RID957_RID5825	RID51207	right external iliac artery
+RID1195_RID5824	RID51208	left external iliac vein
+RID1195_RID5825	RID51209	right external iliac vein
+RID958_RID5824	RID51210	left common femoral artery
+RID958_RID5825	RID51211	right common femoral artery
+RID961_RID5824	RID51212	left superficial femoral artery
+RID961_RID5825	RID51213	right superficial femoral artery
+RID1199_RID5824	RID51214	left femoral vein
+RID1199_RID5825	RID51215	right femoral vein
+RID959_RID5824	RID51216	left deep femoral artery
+RID959_RID5825	RID51217	right deep femoral artery
+RID1197_RID5824	RID51218	left great saphenous vein
+RID1197_RID5825	RID51219	right great saphenous vein
+RID1202_RID5824	RID51220	left small saphenous vein
+RID1202_RID5825	RID51221	right small saphenous vein
+RID962_RID5824	RID51222	left popliteal artery
+RID962_RID5825	RID51223	right popliteal artery
+RID1201_RID5824	RID51224	left popliteal vein
+RID1201_RID5825	RID51225	right popliteal vein
+RID971_RID5824	RID51226	left anterior tibial artery
+RID971_RID5825	RID51227	right anterior tibial artery
+RID1205_RID5824	RID51228	left anterior tibial vein
+RID1205_RID5825	RID51229	right anterior tibial vein
+RID967_RID5824	RID51230	left posterior tibial artery
+RID967_RID5825	RID51231	right posterior tibial artery
+RID1207_RID5824	RID51232	left posterior tibial vein
+RID1207_RID5825	RID51233	right posterior tibial vein
+RID964_RID5824	RID51234	left peroneal artery
+RID964_RID5825	RID51235	right peroneal artery
+RID1206_RID5824	RID51236	left peroneal vein
+RID1206_RID5825	RID51237	right peroneal vein
+RID972_RID5824	RID51238	left dorsalis pedis artery
+RID972_RID5825	RID51239	right dorsalis pedis artery
+RID970_RID5824	RID51240	left plantar arterial arch
+RID970_RID5825	RID51241	right plantar arterial arch
+RID2629_RID5824	RID51242	left gluteus maximus muscle
+RID2629_RID5825	RID51243	right gluteus maximus muscle
+RID2630_RID5824	RID51244	left gluteus medius muscle
+RID2630_RID5825	RID51245	right gluteus medius muscle
+RID2631_RID5824	RID51246	left gluteus minimus muscle
+RID2631_RID5825	RID51247	right gluteus minimus muscle
+RID2703_RID5824	RID51248	left tensor fasciae latae muscle
+RID2703_RID5825	RID51249	right tensor fasciae latae muscle
+RID3162_RID5824	RID51250	left extensor digitorum brevis muscle
+RID3162_RID5825	RID51251	right extensor digitorum brevis muscle
+RID3163_RID5824	RID51252	left extensor hallucis brevis muscle
+RID3163_RID5825	RID51253	right extensor hallucis brevis muscle
+RID3166_RID5824	RID51254	left flexor digitorum brevis muscle
+RID3166_RID5825	RID51255	right flexor digitorum brevis muscle
+RID3173_RID5824	RID51256	left flexor hallucis brevis muscle
+RID3173_RID5825	RID51257	right flexor hallucis brevis muscle
+RID3165_RID5824	RID51258	left abductor hallucis muscle
+RID3165_RID5825	RID51259	right abductor hallucis muscle
+RID3176_RID5824	RID51260	left adductor hallucis muscle
+RID3176_RID5825	RID51261	right adductor hallucis muscle
+RID3169_RID5824	RID51262	left quadratus plantae muscle
+RID3169_RID5825	RID51263	right quadratus plantae muscle
+RID3172_RID5824	RID51264	left lumbrical muscle of foot
+RID3172_RID5825	RID51265	right lumbrical muscle of foot
+RID3167_RID5824	RID51266	left abductor digiti minimi muscle of foot
+RID3167_RID5825	RID51267	right abductor digiti minimi muscle of foot
+RID3181_RID5824	RID51268	left plantar interosseous muscle of foot
+RID3181_RID5825	RID51269	right plantar interosseous muscle of foot
+RID3182_RID5824	RID51270	left dorsal interosseous muscle of foot
+RID3182_RID5825	RID51271	right dorsal interosseous muscle of foot
+RID465_RID5824	RID51272	left inguinal lymph node
+RID465_RID5825	RID51273	right inguinal lymph node
+RID1850_RID5824	RID51274	left upper extremity
+RID1850_RID5825	RID51275	right upper extremity
+RID39518_RID5824	RID51276	left shoulder
+RID39518_RID5825	RID51277	right shoulder
+RID1968_RID5824	RID51278	left arm
+RID1968_RID5825	RID51279	right arm
+RID2010_RID5824	RID51280	left elbow
+RID2010_RID5825	RID51281	right elbow
+RID2107_RID5824	RID51282	left forearm
+RID2107_RID5825	RID51283	right forearm
+RID2177_RID5824	RID51284	left wrist
+RID2177_RID5825	RID51285	right wrist
+RID2318_RID5824	RID51286	left hand
+RID2318_RID5825	RID51287	right hand
+RID1892_RID5824	RID51288	left costoclavicular ligament
+RID1892_RID5825	RID51289	right costoclavicular ligament
+RID1916_RID5824	RID51290	left glenohumeral ligament
+RID1916_RID5825	RID51291	right glenohumeral ligament
+RID1972_RID5824	RID51292	left anatomical neck of humerus
+RID1972_RID5825	RID51293	right anatomical neck of humerus
+RID1985_RID5824	RID51294	left medial epicondyle of humerus
+RID1985_RID5825	RID51295	right medial epicondyle of humerus
+RID1984_RID5824	RID51296	left lateral epicondyle of humerus
+RID1984_RID5825	RID51297	right lateral epicondyle of humerus
+RID2011_RID5824	RID51298	left elbow joint
+RID2011_RID5825	RID51299	right elbow joint
+RID2086_RID5824	RID51300	left bicipitoradial bursa
+RID2086_RID5825	RID51301	right bicipitoradial bursa
+RID2068_RID5824	RID51302	left common extensor tendon
+RID2068_RID5825	RID51303	right common extensor tendon
+RID2203_RID5824	RID51304	left distal radioulnar joint
+RID2203_RID5825	RID51305	right distal radioulnar joint
+RID2230_RID5824	RID51306	left palmar radioulnar ligament
+RID2230_RID5825	RID51307	right palmar radioulnar ligament
+RID2229_RID5824	RID51308	left dorsal radioulnar ligament
+RID2229_RID5825	RID51309	right dorsal radioulnar ligament
+RID2259_RID5824	RID51310	left scapholunate ligament
+RID2259_RID5825	RID51311	right scapholunate ligament
+RID2249_RID5824	RID51312	left capitohamate joint
+RID2249_RID5825	RID51313	right capitohamate joint
+RID2247_RID5824	RID51314	left capitolunate joint
+RID2247_RID5825	RID51315	right capitolunate joint
+RID2313_RID5824	RID51316	left flexor retinaculum
+RID2313_RID5825	RID51317	right flexor retinaculum
+RID2309_RID5824	RID51318	left extensor retinaculum
+RID2309_RID5825	RID51319	right extensor retinaculum
+RID2202_RID5824	RID51320	left wrist joint
+RID2202_RID5825	RID51321	right wrist joint
+RID2181_RID5824	RID51322	left scaphoid
+RID2181_RID5825	RID51323	right scaphoid
+RID2187_RID5824	RID51324	left lunate
+RID2187_RID5825	RID51325	right lunate
+RID2189_RID5824	RID51326	left triquetrum
+RID2189_RID5825	RID51327	right triquetrum
+RID2191_RID5824	RID51328	left pisiform
+RID2191_RID5825	RID51329	right pisiform
+RID2193_RID5824	RID51330	left trapezium
+RID2193_RID5825	RID51331	right trapezium
+RID2195_RID5824	RID51332	left trapezoid
+RID2195_RID5825	RID51333	right trapezoid
+RID2197_RID5824	RID51334	left capitate
+RID2197_RID5825	RID51335	right capitate
+RID2198_RID5824	RID51336	left hamate
+RID2198_RID5825	RID51337	right hamate
+RID2200_RID5824	RID51338	left hook of hamate
+RID2200_RID5825	RID51339	right hook of hamate
+RID2320_RID5824	RID51340	left metacarpal bone
+RID2320_RID5825	RID51341	right metacarpal bone
+RID34545_RID5824	RID51342	left first metacarpal bone
+RID34545_RID5825	RID51343	right first metacarpal bone
+RID34546_RID5824	RID51344	left second metacarpal bone
+RID34546_RID5825	RID51345	right second metacarpal bone
+RID34547_RID5824	RID51346	left third metacarpal bone
+RID34547_RID5825	RID51347	right third metacarpal bone
+RID34548_RID5824	RID51348	left fourth metacarpal bone
+RID34548_RID5825	RID51349	right fourth metacarpal bone
+RID34549_RID5824	RID51350	left fifth metacarpal bone
+RID34549_RID5825	RID51351	right fifth metacarpal bone
+RID2332_RID2392	RID51352	metacarpophalangeal joint of thumb
+RID2332_RID2392_RID5824	RID51353	metacarpophalangeal joint of left thumb
+RID2332_RID2392_RID5825	RID51354	metacarpophalangeal joint of right thumb
+RID2332_RID2394	RID51355	metacarpophalangeal joint of index finger
+RID2332_RID2394_RID5824	RID51356	metacarpophalangeal joint of left index finger
+RID2332_RID2394_RID5825	RID51357	metacarpophalangeal joint of right index finger
+RID2332_RID2396	RID51358	metacarpophalangeal joint of middle finger
+RID2332_RID2396_RID5824	RID51359	metacarpophalangeal joint of left middle finger
+RID2332_RID2396_RID5825	RID51360	metacarpophalangeal joint of right middle finger
+RID2332_RID2398	RID51361	metacarpophalangeal joint of ring finger
+RID2332_RID2398_RID5824	RID51362	metacarpophalangeal joint of left ring finger
+RID2332_RID2398_RID5825	RID51363	metacarpophalangeal joint of right ring finger
+RID2332_RID2400	RID51364	metacarpophalangeal joint of small finger
+RID2332_RID2400_RID5824	RID51365	metacarpophalangeal joint of left small finger
+RID2332_RID2400_RID5825	RID51366	metacarpophalangeal joint of right small finger
+RID34533_RID5824	RID51367	interphalangeal joint of left thumb
+RID34533_RID5825	RID51368	interphalangeal joint of right thumb
+RID2408_RID2394	RID51369	proximal interphalangeal joint of index finger
+RID2408_RID2394_RID5824	RID51370	proximal interphalangeal joint of left index finger
+RID2408_RID2394_RID5825	RID51371	proximal interphalangeal joint of right index finger
+RID2408_RID2396	RID51372	proximal interphalangeal joint of middle finger
+RID2408_RID2396_RID5824	RID51373	proximal interphalangeal joint of left middle finger
+RID2408_RID2396_RID5825	RID51374	proximal interphalangeal joint of right middle finger
+RID2408_RID2398	RID51375	proximal interphalangeal joint of ring finger
+RID2408_RID2398_RID5824	RID51376	proximal interphalangeal joint of left ring finger
+RID2408_RID2398_RID5825	RID51377	proximal interphalangeal joint of right ring finger
+RID2408_RID2400	RID51378	proximal interphalangeal joint of small finger
+RID2408_RID2400_RID5824	RID51379	proximal interphalangeal joint of left small finger
+RID2408_RID2400_RID5825	RID51380	proximal interphalangeal joint of right small finger
+RID2418_RID2394	RID51381	distal interphalangeal joint of index finger
+RID2418_RID2394_RID5824	RID51382	distal interphalangeal joint of left index finger
+RID2418_RID2394_RID5825	RID51383	distal interphalangeal joint of right index finger
+RID2418_RID2396	RID51384	distal interphalangeal joint of middle finger
+RID2418_RID2396_RID5824	RID51385	distal interphalangeal joint of left middle finger
+RID2418_RID2396_RID5825	RID51386	distal interphalangeal joint of right middle finger
+RID2418_RID2398	RID51387	distal interphalangeal joint of ring finger
+RID2418_RID2398_RID5824	RID51388	distal interphalangeal joint of left ring finger
+RID2418_RID2398_RID5825	RID51389	distal interphalangeal joint of right ring finger
+RID2418_RID2400	RID51390	distal interphalangeal joint of small finger
+RID2418_RID2400_RID5824	RID51391	distal interphalangeal joint of left small finger
+RID2418_RID2400_RID5825	RID51392	distal interphalangeal joint of right small finger
+RID2404_RID2392	RID51393	proximal phalanx of thumb
+RID2404_RID2392_RID5824	RID51394	proximal phalanx of left thumb
+RID2404_RID2392_RID5825	RID51395	proximal phalanx of right thumb
+RID2404_RID2394	RID51396	proximal phalanx of index finger
+RID2404_RID2394_RID5824	RID51397	proximal phalanx of left index finger
+RID2404_RID2394_RID5825	RID51398	proximal phalanx of right index finger
+RID2404_RID2396	RID51399	proximal phalanx of middle finger
+RID2404_RID2396_RID5824	RID51400	proximal phalanx of left middle finger
+RID2404_RID2396_RID5825	RID51401	proximal phalanx of right middle finger
+RID2404_RID2398	RID51402	proximal phalanx of ring finger
+RID2404_RID2398_RID5824	RID51403	proximal phalanx of left ring finger
+RID2404_RID2398_RID5825	RID51404	proximal phalanx of right ring finger
+RID2404_RID2400	RID51405	proximal phalanx of small finger
+RID2404_RID2400_RID5824	RID51406	proximal phalanx of left small finger
+RID2404_RID2400_RID5825	RID51407	proximal phalanx of right small finger
+RID2405_RID2394	RID51408	middle phalanx of index finger
+RID2405_RID2394_RID5824	RID51409	middle phalanx of left index finger
+RID2405_RID2394_RID5825	RID51410	middle phalanx of right index finger
+RID2405_RID2396	RID51411	middle phalanx of middle finger
+RID2405_RID2396_RID5824	RID51412	middle phalanx of left middle finger
+RID2405_RID2396_RID5825	RID51413	middle phalanx of right middle finger
+RID2405_RID2398	RID51414	middle phalanx of ring finger
+RID2405_RID2398_RID5824	RID51415	middle phalanx of left ring finger
+RID2405_RID2398_RID5825	RID51416	middle phalanx of right ring finger
+RID2405_RID2400	RID51417	middle phalanx of small finger
+RID2405_RID2400_RID5824	RID51418	middle phalanx of left small finger
+RID2405_RID2400_RID5825	RID51419	middle phalanx of right small finger
+RID2406_RID2392	RID51420	distal phalanx of thumb
+RID2406_RID2392_RID5824	RID51421	distal phalanx of left thumb
+RID2406_RID2392_RID5825	RID51422	distal phalanx of right thumb
+RID2406_RID2394	RID51423	distal phalanx of index finger
+RID2406_RID2394_RID5824	RID51424	distal phalanx of left index finger
+RID2406_RID2394_RID5825	RID51425	distal phalanx of right index finger
+RID2406_RID2396	RID51426	distal phalanx of middle finger
+RID2406_RID2396_RID5824	RID51427	distal phalanx of left middle finger
+RID2406_RID2396_RID5825	RID51428	distal phalanx of right middle finger
+RID2406_RID2398	RID51429	distal phalanx of ring finger
+RID2406_RID2398_RID5824	RID51430	distal phalanx of left ring finger
+RID2406_RID2398_RID5825	RID51431	distal phalanx of right ring finger
+RID2406_RID2400	RID51432	distal phalanx of small finger
+RID2406_RID2400_RID5824	RID51433	distal phalanx of left small finger
+RID2406_RID2400_RID5825	RID51434	distal phalanx of right small finger
+RID1015_RID5824	RID51435	left brachial vein
+RID1015_RID5825	RID51436	right brachial vein
+RID867_RID5824	RID51437	left deep palmar arch
+RID867_RID5825	RID51438	right deep palmar arch
+RID871_RID5824	RID51439	left superficial palmar arch
+RID871_RID5825	RID51440	right superficial palmar arch
+RID1517_RID5824	RID51441	left axillary lymph node
+RID1517_RID5825	RID51442	right axillary lymph node
+RID13091_RID5824	RID51443	left inferior epigastric artery
+RID13091_RID5825	RID51444	right inferior epigastric artery
+RID225_RID5824	RID51445	left renal calyx
+RID225_RID5825	RID51446	right renal calyx
+RID7780_RID5824	RID51447	left erector spinae muscle group
+RID7780_RID5825	RID51448	right erector spinae muscle group
+RID50392_RID6182	RID51449	C2/C3 cervical intervertebral disk
+RID50392_RID6183	RID51450	C3/C4 cervical intervertebral disk
+RID50392_RID6184	RID51451	C4/C5 cervical intervertebral disk
+RID50392_RID6185	RID51452	C5/C6 cervical intervertebral disk
+RID50392_RID6186	RID51453	C6/C7 cervical intervertebral disk
+RID50392_RID6187	RID51454	C7/T1 cervical intervertebral disk
+RID28830_RID6202	RID51455	L1/L2 lumbar intervertebral disk
+RID28830_RID6203	RID51456	L2/L3 lumbar intervertebral disk
+RID28830_RID6204	RID51457	L3/L4 lumbar intervertebral disk
+RID28830_RID6205	RID51458	L4/L5 lumbar intervertebral disk
+RID28830_RID6206	RID51459	L5/S1 lumbar intervertebral disk
+RID28591_RID6151	RID51460	first rib
+RID28591_RID6151_RID5824	RID51461	left first rib
+RID28591_RID6151_RID5825	RID51462	right first rib
+RID28591_RID6152	RID51463	second rib
+RID28591_RID6152_RID5824	RID51464	left second rib
+RID28591_RID6152_RID5825	RID51465	right second rib
+RID28591_RID6153	RID51466	third rib
+RID28591_RID6153_RID5824	RID51467	left third rib
+RID28591_RID6153_RID5825	RID51468	right third rib
+RID28591_RID6154	RID51469	fourth rib
+RID28591_RID6154_RID5824	RID51470	left fourth rib
+RID28591_RID6154_RID5825	RID51471	right fourth rib
+RID28591_RID6155	RID51472	fifth rib
+RID28591_RID6155_RID5824	RID51473	left fifth rib
+RID28591_RID6155_RID5825	RID51474	right fifth rib
+RID28591_RID6156	RID51475	sixth rib
+RID28591_RID6156_RID5824	RID51476	left sixth rib
+RID28591_RID6156_RID5825	RID51477	right sixth rib
+RID28591_RID6157	RID51478	seventh rib
+RID28591_RID6157_RID5824	RID51479	left seventh rib
+RID28591_RID6157_RID5825	RID51480	right seventh rib
+RID28591_RID6158	RID51481	eighth rib
+RID28591_RID6158_RID5824	RID51482	left eighth rib
+RID28591_RID6158_RID5825	RID51483	right eighth rib
+RID28591_RID6159	RID51484	ninth rib
+RID28591_RID6159_RID5824	RID51485	left ninth rib
+RID28591_RID6159_RID5825	RID51486	right ninth rib
+RID28591_RID6160	RID51487	tenth rib
+RID28591_RID6160_RID5824	RID51488	left tenth rib
+RID28591_RID6160_RID5825	RID51489	right tenth rib
+RID28591_RID6161	RID51490	eleventh rib
+RID28591_RID6161_RID5824	RID51491	left eleventh rib
+RID28591_RID6161_RID5825	RID51492	right eleventh rib
+RID28591_RID6162	RID51493	twelfth rib
+RID28591_RID6162_RID5824	RID51494	left twelfth rib
+RID28591_RID6162_RID5825	RID51495	right twelfth rib
+RID228_RID5824	RID51496	left renal pelvis
+RID228_RID5825	RID51497	right renal pelvis
+RID38762_RID5824	RID51498	left inferior phrenic artery
+RID38762_RID5825	RID51499	right inferior phrenic artery
+RID39500_RID5824	RID51500	left levator ani
+RID39500_RID5825	RID51501	right levator ani
+RID2633_RID5825	RID51502	right obturator internus muscle
+RID2633_RID5824	RID51503	left obturator internus muscle
+RID2636_RID5824	RID51504	left obturator externus muscle
+RID2636_RID5825	RID51505	right obturator externus muscle
+RID953_RID5824	RID51506	left obturator artery
+RID953_RID5825	RID51507	right obturator artery
+RID954_RID5824	RID51508	left internal pudendal artery
+RID954_RID5825	RID51509	right internal pudendal artery
+RID358_RID5824	RID51510	left vas deferens
+RID358_RID5825	RID51511	right vas deferens
+RID2632_RID5824	RID51512	left piriformis muscle
+RID2632_RID5825	RID51513	right piriformis muscle
+RID7819_RID5825	RID51514	right coccygeus muscle
+RID7819_RID5824	RID51515	left coccygeus muscle
+RID13315_RID5824	RID51516	left inguinal ligament
+RID13315_RID5825	RID51517	right inguinal ligament
+RID13087_RID5824	RID51518	left superior vesical artery
+RID13087_RID5825	RID51519	right superior vesical artery
+RID13086_RID5824	RID51520	left inferior vesical artery
+RID13086_RID5825	RID51521	right inferior vesical artery
+RID956_RID5824	RID51522	left middle rectal artery
+RID956_RID5825	RID51523	right middle rectal artery
+RID947_RID5824	RID51524	left lateral sacral artery
+RID947_RID5825	RID51525	right lateral sacral artery
+RID948_RID5824	RID51526	left iliolumbar artery
+RID948_RID5825	RID51527	right iliolumbar artery
+RID1176_RID5824	RID51528	left ascending lumbar vein
+RID1176_RID5825	RID51529	right ascending lumbar vein
+RID34263_RID5824	RID51530	left intramammary lymph node
+RID34263_RID5825	RID51531	right intramammary lymph node
+RID466_RID5824	RID51532	left mesorectal lymph node
+RID466_RID5825	RID51533	right mesorectal lymph node
+RID1522_RID5824	RID51534	left superior diaphragmatic lymph node
+RID1522_RID5825	RID51535	right superior diaphragmatic lymph node
+RID584_RID5824	RID51536	left common carotid artery
+RID584_RID5825	RID51537	right common carotid artery
+RID585_RID5824	RID51538	left internal carotid artery
+RID585_RID5825	RID51539	right internal carotid artery
+RID684_RID5824	RID51540	left external carotid artery
+RID684_RID5825	RID51541	right external carotid artery
+RID685_RID5824	RID51542	left superior thyroid artery
+RID685_RID5825	RID51543	right superior thyroid artery
+RID692_RID5824	RID51544	left ascending pharyngeal artery
+RID692_RID5825	RID51545	right ascending pharyngeal artery
+RID837_RID5824	RID51546	left thyrocervical trunk
+RID837_RID5825	RID51547	right thyrocervical trunk
+RID853_RID5824	RID51548	left costocervical trunk
+RID853_RID5825	RID51549	right costocervical trunk
+RID1024_RID5824	RID51550	left internal jugular vein
+RID1024_RID5825	RID51551	right internal jugular vein
+RID1037_RID5824	RID51552	left superior thyroid vein
+RID1037_RID5825	RID51553	right superior thyroid vein
+RID1079_RID5824	RID51554	left vertebral vein
+RID1079_RID5825	RID51555	right vertebral vein
+RID6383_RID9080	RID51556	cranial cavity
+RID7565_RID5824	RID51557	left retropharyngeal space
+RID7565_RID5825	RID51558	right retropharyngeal space
+RID7569_RID5824	RID51559	left masticator space
+RID7569_RID5825	RID51560	right masticator space
+RID7572_RID5824	RID51561	left perivertebral space
+RID7572_RID5825	RID51562	right perivertebral space
+RID7568_RID5824	RID51563	left carotid space
+RID7568_RID5825	RID51564	right carotid space
+RID7500_RID5824	RID51565	left sternocleidomastoid muscle
+RID7500_RID5825	RID51566	right sternocleidomastoid muscle
+RID7519_RID5824	RID51567	left sternohyoid muscle
+RID7519_RID5825	RID51568	right sternohyoid muscle
+RID7520_RID5824	RID51569	left omohyoid muscle
+RID7520_RID5825	RID51570	right omohyoid muscle
+RID7523_RID5824	RID51571	left sternothyroid muscle
+RID7523_RID5825	RID51572	right sternothyroid muscle
+RID7524_RID5824	RID51573	left thyrohyoid muscle
+RID7524_RID5825	RID51574	right thyrohyoid muscle
+RID7512_RID5824	RID51575	left digastric muscle
+RID7512_RID5825	RID51576	right digastric muscle
+RID7516_RID5824	RID51577	left mylohyoid muscle
+RID7516_RID5825	RID51578	right mylohyoid muscle
+RID7515_RID5824	RID51579	left stylohyoid muscle
+RID7515_RID5825	RID51580	right stylohyoid muscle
+RID7517_RID5824	RID51581	left geniohyoid muscle
+RID7517_RID5825	RID51582	right geniohyoid muscle
+RID7496_RID5824	RID51583	left anterior scalene muscle
+RID7496_RID5825	RID51584	right anterior scalene muscle
+RID7497_RID5824	RID51585	left middle scalene muscle
+RID7497_RID5825	RID51586	right middle scalene muscle
+RID7498_RID5824	RID51587	left posterior scalene muscle
+RID7498_RID5825	RID51588	right posterior scalene muscle
+RID7815_RID5824	RID51589	left spinalis cervicis
+RID7815_RID5825	RID51590	right spinalis cervicis
+RID7649_RID5824	RID51591	left oblique arytenoid muscle
+RID7649_RID5825	RID51592	right oblique arytenoid muscle
+RID7643_RID5824	RID51593	left posterior cricoarytenoid muscle
+RID7643_RID5825	RID51594	right posterior cricoarytenoid muscle
+RID7645_RID5824	RID51595	left lateral cricoarytenoid muscle
+RID7645_RID5825	RID51596	right lateral cricoarytenoid muscle
+RID7647_RID5824	RID51597	left thyroarytenoid muscle
+RID7647_RID5825	RID51598	right thyroarytenoid muscle
+RID7640_RID5824	RID51599	left cricothyroid muscle
+RID7640_RID5825	RID51600	right cricothyroid muscle
+RID7563_RID5824	RID51601	left salpingopharyngeus muscle
+RID7563_RID5825	RID51602	right salpingopharyngeus muscle
+RID7548_RID5824	RID51603	left superior constrictor muscle
+RID7548_RID5825	RID51604	right superior constrictor muscle
+RID7553_RID5824	RID51605	left middle constrictor muscle
+RID7553_RID5825	RID51606	right middle constrictor muscle
+RID7560_RID5824	RID51607	left palatopharyngeus muscle
+RID7560_RID5825	RID51608	right palatopharyngeus muscle
+RID7556_RID5824	RID51609	left inferior constrictor muscle
+RID7556_RID5825	RID51610	right inferior constrictor muscle
+RID7559_RID5824	RID51611	left stylopharyngeus muscle
+RID7559_RID5825	RID51612	right stylopharyngeus muscle
+RID1516_RID5824	RID51613	left supraclavicular lymph node
+RID1516_RID5825	RID51614	right supraclavicular lymph node
+RID9993_RID5824	RID51615	left half of pharyngeal tonsil
+RID9993_RID5825	RID51616	right half of pharyngeal tonsil
+RID10010_RID5824	RID51617	left palatine tonsil
+RID10010_RID5825	RID51618	right palatine tonsil
+RID9998_RID5824	RID51619	left tubal tonsil
+RID9998_RID5825	RID51620	right tubal tonsil
+RID10008_RID5824	RID51621	left lingual tonsil
+RID10008_RID5825	RID51622	right lingual tonsil
+RID9573_RID5824	RID51623	left orbit
+RID9573_RID5825	RID51624	right orbit
+RID9592_RID5824	RID51625	left globe
+RID9592_RID5825	RID51626	right globe
+RID9725_RID5824	RID51627	left intraconal space of orbit
+RID9725_RID5825	RID51628	right intraconal space of orbit
+RID9726_RID5824	RID51629	left extraconal space of orbit
+RID9726_RID5825	RID51630	right extraconal space of orbit
+RID9675_RID5824	RID51631	left anterior chamber of globe
+RID9675_RID5825	RID51632	right anterior chamber of globe
+RID9678_RID5824	RID51633	left posterior chamber of globe
+RID9678_RID5825	RID51634	right posterior chamber of globe
+RID9606_RID5824	RID51635	left cornea
+RID9606_RID5825	RID51636	right cornea
+RID9688_RID5824	RID51637	left lens
+RID9688_RID5825	RID51638	right lens
+RID9635_RID5824	RID51639	left iris
+RID9635_RID5825	RID51640	right iris
+RID9682_RID5824	RID51641	left vitreous body
+RID9682_RID5825	RID51642	right vitreous body
+RID9651_RID5824	RID51643	left retina
+RID9651_RID5825	RID51644	right retina
+RID9594_RID5824	RID51645	left sclera
+RID9594_RID5825	RID51646	right sclera
+RID9624_RID5824	RID51647	left ciliary body
+RID9624_RID5825	RID51648	right ciliary body
+RID9617_RID5824	RID51649	left choroid of globe
+RID9617_RID5825	RID51650	right choroid of globe
+RID10053_RID5824	RID51651	left ear
+RID10053_RID5825	RID51652	right ear
+RID10054_RID5824	RID51653	left external ear
+RID10054_RID5825	RID51654	right external ear
+RID13303_RID5824	RID51655	left middle ear
+RID13303_RID5825	RID51656	right middle ear
+RID10199_RID5824	RID51657	left inner ear
+RID10199_RID5825	RID51658	right inner ear
+RID10094_RID5824	RID51659	left external auditory canal
+RID10094_RID5825	RID51660	right external auditory canal
+RID10100_RID5824	RID51661	left tympanic membrane
+RID10100_RID5825	RID51662	right tympanic membrane
+RID10109_RID5824	RID51663	left tympanic cavity
+RID10109_RID5825	RID51664	right tympanic cavity
+RID9419_RID5824	RID51665	left eustachian tube
+RID9419_RID5825	RID51666	right eustachian tube
+RID10223_RID5824	RID51667	left cochlea
+RID10223_RID5825	RID51668	right cochlea
+RID9392_RID5824	RID51669	left internal auditory canal
+RID9392_RID5825	RID51670	right internal auditory canal
+RID10163_RID5824	RID51671	left malleus
+RID10163_RID5825	RID51672	right malleus
+RID10165_RID5824	RID51673	left handle of malleus
+RID10165_RID5825	RID51674	right handle of malleus
+RID10166_RID5824	RID51675	left head of malleus
+RID10166_RID5825	RID51676	right head of malleus
+RID10167_RID5824	RID51677	left neck of malleus
+RID10167_RID5825	RID51678	right neck of malleus
+RID10168_RID5824	RID51679	left lateral process of malleus
+RID10168_RID5825	RID51680	right lateral process of malleus
+RID10169_RID5824	RID51681	left anterior process of malleus
+RID10169_RID5825	RID51682	right anterior process of malleus
+RID10190_RID5824	RID51683	left posterior fold of malleus
+RID10190_RID5825	RID51684	right posterior fold of malleus
+RID10191_RID5824	RID51685	left anterior fold of malleus
+RID10191_RID5825	RID51686	right anterior fold of malleus
+RID10157_RID5824	RID51687	left incus
+RID10157_RID5825	RID51688	right incus
+RID10159_RID5824	RID51689	left body of incus
+RID10159_RID5825	RID51690	right body of incus
+RID10160_RID5824	RID51691	left long process of incus
+RID10160_RID5825	RID51692	right long process of incus
+RID10161_RID5824	RID51693	left lenticular process of incus
+RID10161_RID5825	RID51694	right lenticular process of incus
+RID10162_RID5824	RID51695	left short process of incus
+RID10162_RID5825	RID51696	right short process of incus
+RID10197_RID5824	RID51697	left fold of incus
+RID10197_RID5825	RID51698	right fold of incus
+RID10151_RID5824	RID51699	left stapes
+RID10151_RID5825	RID51700	right stapes
+RID10153_RID5824	RID51701	left head of stapes
+RID10153_RID5825	RID51702	right head of stapes
+RID10154_RID5824	RID51703	left anterior limb of stapes
+RID10154_RID5825	RID51704	right anterior limb of stapes
+RID10155_RID5824	RID51705	left posterior limb of stapes
+RID10155_RID5825	RID51706	right posterior limb of stapes
+RID10156_RID5824	RID51707	left footplate of stapes
+RID10156_RID5825	RID51708	right footplate of stapes
+RID10202_RID5824	RID51709	left vestibule of bony labyrinth
+RID10202_RID5825	RID51710	right vestibule of bony labyrinth
+RID10143_RID5824	RID51711	left mastoid antrum
+RID10143_RID5825	RID51712	right mastoid antrum
+RID10214_RID5824	RID51713	left superior semicircular canal
+RID10214_RID5825	RID51714	right superior semicircular canal
+RID10216_RID5824	RID51715	left posterior semicircular canal
+RID10216_RID5825	RID51716	right posterior semicircular canal
+RID10218_RID5824	RID51717	left lateral semicircular canal
+RID10218_RID5825	RID51718	right lateral semicircular canal
+RID9567_RID5824	RID51719	left ethmoidal infundibulum
+RID9567_RID5825	RID51720	right ethmoidal infundibulum
+RID9535_RID5824	RID51721	left superior meatus
+RID9535_RID5825	RID51722	right superior meatus
+RID9536_RID5824	RID51723	left middle meatus
+RID9536_RID5825	RID51724	right middle meatus
+RID9537_RID5824	RID51725	left inferior meatus
+RID9537_RID5825	RID51726	right inferior meatus
+RID9566_RID5824	RID51727	left ethmoidal bulla
+RID9566_RID5825	RID51728	right ethmoidal bulla
+RID10049_RID5824	RID51729	left superior turbinate
+RID10049_RID5825	RID51730	right superior turbinate
+RID10050_RID5824	RID51731	left middle turbinate
+RID10050_RID5825	RID51732	right middle turbinate
+RID10051_RID5824	RID51733	left inferior turbinate
+RID10051_RID5825	RID51734	right inferior turbinate
+RID9206_RID5824	RID51735	left uncinate process of ethmoid
+RID9206_RID5825	RID51736	right uncinate process of ethmoid
+RID9555_RID5824	RID51737	left frontal sinus
+RID9555_RID5825	RID51738	right frontal sinus
+RID9557_RID5824	RID51739	left maxillary sinus
+RID9557_RID5825	RID51740	right maxillary sinus
+RID9569_RID5824	RID51741	left sphenoid sinus
+RID9569_RID5825	RID51742	right sphenoid sinus
+RID9561_RID5824	RID51743	left ethmoid sinus
+RID9561_RID5825	RID51744	right ethmoid sinus
+RID650_RID5824	RID51745	left A1 segment of anterior cerebral artery
+RID650_RID5825	RID51746	right A1 segment of anterior cerebral artery
+RID651_RID5824	RID51747	left A2 segment of anterior cerebral artery
+RID651_RID5825	RID51748	right A2 segment of anterior cerebral artery
+RID666_RID5824	RID51749	left M1 segment of middle cerebral artery
+RID666_RID5825	RID51750	right M1 segment of middle cerebral artery
+RID671_RID5824	RID51751	left M2 segment of middle cerebral artery
+RID671_RID5825	RID51752	right M2 segment of middle cerebral artery
+RID680_RID5824	RID51753	left M3 segment of middle cerebral artery
+RID680_RID5825	RID51754	right M3 segment of middle cerebral artery
+RID682_RID5824	RID51755	left M4 segment of middle cerebral artery
+RID682_RID5825	RID51756	right M4 segment of middle cerebral artery
+RID669_RID5824	RID51757	left lateral lenticulostriate artery
+RID669_RID5825	RID51758	right lateral lenticulostriate artery
+RID676_RID5824	RID51759	left artery of central sulcus
+RID676_RID5825	RID51760	right artery of central sulcus
+RID658_RID5824	RID51761	left superior internal parietal artery
+RID658_RID5825	RID51762	right superior internal parietal artery
+RID659_RID5824	RID51763	left inferior internal parietal artery
+RID659_RID5825	RID51764	right inferior internal parietal artery
+RID731_RID5824	RID51765	left middle temporal artery
+RID731_RID5825	RID51766	right middle temporal artery
+RID805_RID5824	RID51767	left P1 segment of posterior cerebral artery
+RID805_RID5825	RID51768	right P1 segment of posterior cerebral artery
+RID807_RID5824	RID51769	left P2 segment of posterior cerebral artery
+RID807_RID5825	RID51770	right P2 segment of posterior cerebral artery
+RID810_RID5824	RID51771	left anterior thalamoperforating artery
+RID810_RID5825	RID51772	right anterior thalamoperforating artery
+RID811_RID5824	RID51773	left posterior thalamoperforating artery
+RID811_RID5825	RID51774	right posterior thalamoperforating artery
+RID711_RID5824	RID51775	left occipital artery
+RID711_RID5825	RID51776	right occipital artery
+RID781_RID5824	RID51777	left anterior medullary segment of posterior inferior cerebellar artery
+RID781_RID5825	RID51778	right anterior medullary segment of posterior inferior cerebellar artery
+RID783_RID5824	RID51779	left posterior medullary segment of posterior inferior cerebellar artery
+RID783_RID5825	RID51780	right posterior medullary segment of posterior inferior cerebellar artery
+RID784_RID5824	RID51781	left supratonsillar segment of posterior inferior cerebellar artery
+RID784_RID5825	RID51782	right supratonsillar segment of posterior inferior cerebellar artery
+RID786_RID5824	RID51783	left retrotonsillar segment of posterior inferior cerebellar artery
+RID786_RID5825	RID51784	right retrotonsillar segment of posterior inferior cerebellar artery
+RID787_RID5824	RID51785	left inferior vermian artery of posterior inferior cerebellar artery
+RID787_RID5825	RID51786	right inferior vermian artery of posterior inferior cerebellar artery
+RID793_RID5824	RID51787	left circumflex pontine artery
+RID793_RID5825	RID51788	right circumflex pontine artery
+RID696_RID5824	RID51789	left lingual artery
+RID696_RID5825	RID51790	right lingual artery
+RID701_RID5824	RID51791	left facial artery
+RID701_RID5825	RID51792	right facial artery
+RID734_RID5824	RID51793	left maxillary artery
+RID734_RID5825	RID51794	right maxillary artery
+RID34446_RID5824	RID51795	left superficial cerebral vein
+RID34446_RID5825	RID51796	right superficial cerebral vein
+RID36152_RID5824	RID51797	left inferior cerebral vein
+RID36152_RID5825	RID51798	right inferior cerebral vein
+RID1122_RID5824	RID51799	left transverse sinus
+RID1122_RID5825	RID51800	right transverse sinus
+RID1092_RID5824	RID51801	left sigmoid sinus
+RID1092_RID5825	RID51802	right sigmoid sinus
+RID1094_RID5824	RID51803	left cavernous sinus
+RID1094_RID5825	RID51804	right cavernous sinus
+RID1119_RID5824	RID51805	left sphenoparietal sinus
+RID1119_RID5825	RID51806	right sphenoparietal sinus
+RID1121_RID5824	RID51807	left superior petrosal sinus
+RID1121_RID5825	RID51808	right superior petrosal sinus
+RID1093_RID5824	RID51809	left inferior petrosal sinus
+RID1093_RID5825	RID51810	right inferior petrosal sinus
+RID9912_RID5824	RID51811	left temporalis muscle
+RID9912_RID5825	RID51812	right temporalis muscle
+RID9908_RID5824	RID51813	left masseter muscle
+RID9908_RID5825	RID51814	right masseter muscle
+RID9911_RID5824	RID51815	left medial pterygoid muscle
+RID9911_RID5825	RID51816	right medial pterygoid muscle
+RID9905_RID5824	RID51817	left lateral pterygoid muscle
+RID9905_RID5825	RID51818	right lateral pterygoid muscle
+RID9887_RID5824	RID51819	left occipitofrontalis muscle
+RID9887_RID5825	RID51820	right occipitofrontalis muscle
+RID9875_RID5824	RID51821	left orbicularis oculi muscle
+RID9875_RID5825	RID51822	right orbicularis oculi muscle
+RID9869_RID5824	RID51823	left nasalis muscle
+RID9869_RID5825	RID51824	right nasalis muscle
+RID9854_RID5824	RID51825	left levator labii superioris muscle
+RID9854_RID5825	RID51826	right levator labii superioris muscle
+RID9863_RID5824	RID51827	left zygomaticus major muscle
+RID9863_RID5825	RID51828	right zygomaticus major muscle
+RID9864_RID5824	RID51829	left zygomaticus minor muscle
+RID9864_RID5825	RID51830	right zygomaticus minor muscle
+RID9860_RID5824	RID51831	left depressor anguli oris muscle
+RID9860_RID5825	RID51832	right depressor anguli oris muscle
+RID9867_RID5824	RID51833	left mentalis muscle
+RID9867_RID5825	RID51834	right mentalis muscle
+RID9853_RID5824	RID51835	left depressor labii inferioris muscle
+RID9853_RID5825	RID51836	right depressor labii inferioris muscle
+RID9866_RID5824	RID51837	left buccinator muscle
+RID9866_RID5825	RID51838	right buccinator muscle
+RID9862_RID5824	RID51839	left risorius muscle
+RID9862_RID5825	RID51840	right risorius muscle
+RID9881_RID5824	RID51841	left depressor supercilii muscle
+RID9881_RID5825	RID51842	right depressor supercilii muscle
+RID9880_RID5824	RID51843	left corrugator supercilii muscle
+RID9880_RID5825	RID51844	right corrugator supercilii muscle
+RID9855_RID5824	RID51845	left levator labii superioris alaeque nasi muscle
+RID9855_RID5825	RID51846	right levator labii superioris alaeque nasi muscle
+RID9706_RID5824	RID51847	left superior oblique muscle
+RID9706_RID5825	RID51848	right superior oblique muscle
+RID9701_RID5824	RID51849	left superior rectus muscle
+RID9701_RID5825	RID51850	right superior rectus muscle
+RID9702_RID5824	RID51851	left inferior rectus muscle
+RID9702_RID5825	RID51852	right inferior rectus muscle
+RID9703_RID5824	RID51853	left medial rectus muscle
+RID9703_RID5825	RID51854	right medial rectus muscle
+RID9704_RID5824	RID51855	left lateral rectus muscle
+RID9704_RID5825	RID51856	right lateral rectus muscle
+RID9709_RID5824	RID51857	left inferior oblique muscle
+RID9709_RID5825	RID51858	right inferior oblique muscle
+RID9707_RID5824	RID51859	left trochlea of superior oblique muscle
+RID9707_RID5825	RID51860	right trochlea of superior oblique muscle
+RID9718_RID5824	RID51861	left common tendinous ring of extraocular muscles
+RID9718_RID5825	RID51862	right common tendinous ring of extraocular muscles
+RID9900_RID5824	RID51863	left superior longitudinal muscle of tongue
+RID9900_RID5825	RID51864	right superior longitudinal muscle of tongue
+RID9901_RID5824	RID51865	left inferior longitudinal muscle of tongue
+RID9901_RID5825	RID51866	right inferior longitudinal muscle of tongue
+RID9902_RID5824	RID51867	left transverse muscle of tongue
+RID9902_RID5825	RID51868	right transverse muscle of tongue
+RID9894_RID5824	RID51869	left genioglossus muscle
+RID9894_RID5825	RID51870	right genioglossus muscle
+RID9895_RID5824	RID51871	left hyoglossus muscle
+RID9895_RID5825	RID51872	right hyoglossus muscle
+RID9898_RID5824	RID51873	left styloglossus muscle
+RID9898_RID5825	RID51874	right styloglossus muscle
+RID9899_RID5824	RID51875	left palatoglossus muscle
+RID9899_RID5825	RID51876	right palatoglossus muscle
+RID9903_RID5824	RID51877	left vertical muscle of tongue
+RID9903_RID5825	RID51878	right vertical muscle of tongue
+RID9710_RID5824	RID51879	left levator palpebrae superioris muscle
+RID9710_RID5825	RID51880	right levator palpebrae superioris muscle
+RID9750_RID5824	RID51881	left superior tarsal muscle
+RID9750_RID5825	RID51882	right superior tarsal muscle
+RID9751_RID5824	RID51883	left inferior tarsal muscle
+RID9751_RID5825	RID51884	right inferior tarsal muscle
+RID9989_RID5824	RID51885	left retromolar trigone
+RID9989_RID5825	RID51886	right retromolar trigone
+RID9590_RID5824	RID51887	left superior orbital fissure
+RID9590_RID5825	RID51888	right superior orbital fissure
+RID9591_RID5824	RID51889	left inferior orbital fissure
+RID9591_RID5825	RID51890	right inferior orbital fissure
+RID9779_RID5824	RID51891	left temporomandibular joint
+RID9779_RID5825	RID51892	right temporomandibular joint
+RID9361_RID5824	RID51893	left temporal bone
+RID9361_RID5825	RID51894	right temporal bone
+RID9108_RID5824	RID51895	left ramus of mandible
+RID9108_RID5825	RID51896	right ramus of mandible
+RID9110_RID5824	RID51897	left condyle of mandible
+RID9110_RID5825	RID51898	right condyle of mandible
+RID9115_RID5824	RID51899	left coronoid process of mandible
+RID9115_RID5825	RID51900	right coronoid process of mandible
+RID6389_RID6434	RID51901	supratentorial brain
+RID6381_RID6434	RID51902	infratentorial brain
+RID726_RID5824	RID51903	left superficial temporal artery
+RID726_RID5825	RID51904	right superficial temporal artery
+RID718_RID5824	RID51905	left posterior auricular artery
+RID718_RID5825	RID51906	right posterior auricular artery
+RID9127_RID9279_RID5827_RID5825	RID51907	right maxillary central incisor tooth
+RID9127_RID9279_RID39121_RID5825	RID51908	right maxillary lateral incisor tooth
+RID9126_RID9279_RID5825	RID51909	right maxillary canine tooth
+RID9129_RID9279_RID5996_RID5825	RID51910	right maxillary first premolar tooth
+RID9129_RID9279_RID5998_RID5825	RID51911	right maxillary second premolar tooth
+RID9128_RID9279_RID5996_RID5825	RID51912	right maxillary first molar tooth
+RID9128_RID9279_RID5998_RID5825	RID51913	right maxillary second molar tooth
+RID9128_RID9279_RID6000_RID5825	RID51914	right maxillary third molar tooth
+RID9127_RID9279_RID5827_RID5824	RID51915	left maxillary central incisor tooth
+RID9127_RID9279_RID39121_RID5824	RID51916	left maxillary lateral incisor tooth
+RID9126_RID9279_RID5824	RID51917	left maxillary canine tooth
+RID9129_RID9279_RID5996_RID5824	RID51918	left maxillary first premolar tooth
+RID9129_RID9279_RID5998_RID5824	RID51919	left maxillary second premolar tooth
+RID9128_RID9279_RID5996_RID5824	RID51920	left maxillary first molar tooth
+RID9128_RID9279_RID5998_RID5824	RID51921	left maxillary second molar tooth
+RID9128_RID9279_RID6000_RID5824	RID51922	left maxillary third molar tooth
+RID9127_RID9106_RID5827_RID5825	RID51923	right mandibular central incisor tooth
+RID9127_RID9106_RID39121_RID5825	RID51924	right mandibular lateral incisor tooth
+RID9126_RID9106_RID5825	RID51925	right mandibular canine tooth
+RID9129_RID9106_RID5996_RID5825	RID51926	right mandibular first premolar tooth
+RID9129_RID9106_RID5998_RID5825	RID51927	right mandibular second premolar tooth
+RID9128_RID9106_RID5996_RID5825	RID51928	right mandibular first molar tooth
+RID9128_RID9106_RID5998_RID5825	RID51929	right mandibular second molar tooth
+RID9128_RID9106_RID6000_RID5825	RID51930	right mandibular third molar tooth
+RID9127_RID9106_RID5827_RID5824	RID51931	left mandibular central incisor tooth
+RID9127_RID9106_RID39121_RID5824	RID51932	left mandibular lateral incisor tooth
+RID9126_RID9106_RID5824	RID51933	left mandibular canine tooth
+RID9129_RID9106_RID5996_RID5824	RID51934	left mandibular first premolar tooth
+RID9129_RID9106_RID5998_RID5824	RID51935	left mandibular second premolar tooth
+RID9128_RID9106_RID5996_RID5824	RID51936	left mandibular first molar tooth
+RID9128_RID9106_RID5998_RID5824	RID51937	left mandibular second molar tooth
+RID9128_RID9106_RID6000_RID5824	RID51938	left mandibular third molar tooth
+RID9127_RID9131_RID9279_RID5827_RID5825	RID51939	right deciduous maxillary central incisor tooth
+RID9127_RID9131_RID9279_RID39121_RID5825	RID51940	right deciduous maxillary lateral incisor tooth
+RID9126_RID9131_RID9279_RID5825	RID51941	right deciduous maxillary canine tooth
+RID9128_RID9131_RID9279_RID5996_RID5825	RID51942	right deciduous maxillary first molar tooth
+RID9128_RID9131_RID9279_RID5998_RID5825	RID51943	right deciduous maxillary second molar tooth
+RID9127_RID9131_RID9279_RID5827_RID5824	RID51944	left deciduous maxillary central incisor tooth
+RID9127_RID9131_RID9279_RID39121_RID5824	RID51945	left deciduous maxillary lateral incisor tooth
+RID9126_RID9131_RID9279_RID5824	RID51946	left deciduous maxillary canine tooth
+RID9128_RID9131_RID9279_RID5996_RID5824	RID51947	left deciduous maxillary first molar tooth
+RID9128_RID9131_RID9279_RID5998_RID5824	RID51948	left deciduous maxillary second molar tooth
+RID9127_RID9131_RID9106_RID5827_RID5825	RID51949	right deciduous mandibular central incisor tooth
+RID9127_RID9131_RID9106_RID39121_RID5825	RID51950	right deciduous mandibular lateral incisor tooth
+RID9126_RID9131_RID9106_RID5825	RID51951	right deciduous mandibular canine tooth
+RID9128_RID9131_RID9106_RID5996_RID5825	RID51952	right deciduous mandibular first molar tooth
+RID9128_RID9131_RID9106_RID5998_RID5825	RID51953	right deciduous mandibular second molar tooth
+RID9127_RID9131_RID9106_RID5827_RID5824	RID51954	left deciduous mandibular central incisor tooth
+RID9127_RID9131_RID9106_RID39121_RID5824	RID51955	left deciduous mandibular lateral incisor tooth
+RID9126_RID9131_RID9106_RID5824	RID51956	left deciduous mandibular canine tooth
+RID9128_RID9131_RID9106_RID5996_RID5824	RID51957	left deciduous mandibular first molar tooth
+RID9128_RID9131_RID9106_RID5998_RID5824	RID51958	left deciduous mandibular second molar tooth
+RID6391_RID5824	RID51959	left frontal brain region
+RID6391_RID5825	RID51960	right frontal brain region
+RID6392_RID5824	RID51961	left temporal brain region
+RID6392_RID5825	RID51962	right temporal brain region
+RID6393_RID5824	RID51963	left occipital brain region
+RID6393_RID5825	RID51964	right occipital brain region
+RID6394_RID5824	RID51965	left parietal brain region
+RID6394_RID5825	RID51966	right parietal brain region
